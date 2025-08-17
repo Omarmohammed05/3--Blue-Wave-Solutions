@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <title>Portfolio - BlueWave Solutions | Our Work & Case Studies</title>
+  <meta name="description" content="Explore BlueWave Solutions' portfolio of successful projects. See our case studies in web development, mobile applications, and technology consulting for various businesses.">
+  <meta name="keywords" content="BlueWave Solutions portfolio, case studies, web development projects, mobile app portfolio, tech consulting success stories">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div class="wrapper">
+    <header class="header">
+      <div class="header__container">
+        <a href="index.html" class="header__logo logo" style="display:flex;align-items:center;gap:16px;"><img src="images/logo.png" alt="BlueWave Solutions Logo" style="height:120px;vertical-align:middle;"><span style="font-size:2.5rem; font-family:'Luckiest Guy',cursive; color:#1e3a8a;"></span></a>
+        <div class="header__navigation">
+          <div class="header__menu menu">
+            <nav class="menu__body">
+              <nav class="menu__body">
+                <ul class="menu__list">
+                  <li class="menu__item"><a href="index.html" class="menu__link">Home</a></li>
+                  <li class="menu__item"><a href="about.html" class="menu__link">About</a></li>
+                  <li class="menu__item"><a href="services.html" class="menu__link">Services</a></li>
+                  <li class="menu__item"><a href="portfolio.html" class="menu__link">Portfolio</a></li>
+                  <li class="menu__item"><a href="blog.html" class="menu__link">Blog</a></li>
+                  <li class="menu__item"><a href="contact.html" class="menu__link">Contact</a></li>
+                </ul>
+                <a href="contact.html" class="actions-header__button">Get Started</a>
+              </nav>
+          </div>
+          <div class="header__actions actions-header">
+            <button type="button" class="menu__icon icon-menu"><span></span></button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="page">
+      <section class="page__main main main_services main_pages">
+        <div class="main__container main__container_pages">
+          <h1 class="main__title">Our Portfolio</h1>
+          <div class="main__text main__text_pages">
+            Discover the successful projects we've delivered for our clients. From innovative web applications to cutting-edge mobile apps and strategic technology consulting.
+          </div>
+        </div>
+      </section>
+      
+      <section class="page__portfolio portfolio">
+        <div class="portfolio__container">
+          <div class="portfolio__categories">
+            <h2 class="portfolio__title title">Featured Case Studies</h2>
+            <div class="portfolio__filters">
+              <button class="filter-btn active" data-filter="all">All Projects</button>
+              <button class="filter-btn" data-filter="web">Web Development</button>
+              <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+              <button class="filter-btn" data-filter="consulting">Tech Consulting</button>
+            </div>
+          </div>
+          
+          <div class="portfolio__grid">
+            <div class="portfolio__item" data-category="web">
+              <div class="portfolio__image">
+                <img src="images/portfolio/portfolio-ecommerce-platform.jpg" alt="E-commerce Platform" />
+                <div class="portfolio__overlay">
+                  <h3>E-commerce Platform</h3>
+                  <p>Full-stack e-commerce solution with payment integration</p>
+                  <a href="#" class="portfolio__link button">View Case Study</a>
+                </div>
+              </div>
+              <div class="portfolio__content">
+                <h3 class="portfolio__project-title">Modern E-commerce Platform</h3>
+                <p class="portfolio__description">Built a comprehensive e-commerce platform with custom shopping cart, payment processing, and inventory management for a retail client.</p>
+                <div class="portfolio__tech">
+                  <span class="tech-tag">React</span>
+                  <span class="tech-tag">Node.js</span>
+                  <span class="tech-tag">MongoDB</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="portfolio__item" data-category="mobile">
+              <div class="portfolio__image">
+                <img src="images/portfolio/portfolio-fitness-tracking-app.jpg" alt="Fitness Tracking App" />
+                <div class="portfolio__overlay">
+                  <h3>Fitness Tracking App</h3>
+                  <p>Cross-platform mobile app with real-time tracking</p>
+                  <a href="#" class="portfolio__link button">View Case Study</a>
+                </div>
+              </div>
+              <div class="portfolio__content">
+                <h3 class="portfolio__project-title">Fitness Tracking Mobile App</h3>
+                <p class="portfolio__description">Developed a cross-platform fitness app with workout tracking, social features, and integration with wearable devices.</p>
+                <div class="portfolio__tech">
+                  <span class="tech-tag">React Native</span>
+                  <span class="tech-tag">Firebase</span>
+                  <span class="tech-tag">GraphQL</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="portfolio__item" data-category="consulting">
+              <div class="portfolio__image">
+                <img src="images/portfolio/portfolio-digital-transformation.jpg" alt="Digital Transformation" />
+                <div class="portfolio__overlay">
+                  <h3>Digital Transformation</h3>
+                  <p>Complete technology stack modernization</p>
+                  <a href="#" class="portfolio__link button">View Case Study</a>
+                </div>
+              </div>
+              <div class="portfolio__content">
+                <h3 class="portfolio__project-title">Enterprise Digital Transformation</h3>
+                <p class="portfolio__description">Led complete digital transformation for a manufacturing company, modernizing their legacy systems and implementing cloud solutions.</p>
+                <div class="portfolio__tech">
+                  <span class="tech-tag">Cloud Migration</span>
+                  <span class="tech-tag">API Integration</span>
+                  <span class="tech-tag">DevOps</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="portfolio__item" data-category="web">
+              <div class="portfolio__image">
+                <img src="images/portfolio/portfolio-restaurant-management.png" alt="Restaurant Management" />
+                <div class="portfolio__overlay">
+                  <h3>Restaurant Management System</h3>
+                  <p>Complete restaurant operations platform</p>
+                  <a href="#" class="portfolio__link button">View Case Study</a>
+                </div>
+              </div>
+              <div class="portfolio__content">
+                <h3 class="portfolio__project-title">Restaurant Management System</h3>
+                <p class="portfolio__description">Built an integrated restaurant management system with order processing, inventory tracking, and analytics dashboard.</p>
+                <div class="portfolio__tech">
+                  <span class="tech-tag">Vue.js</span>
+                  <span class="tech-tag">Laravel</span>
+                  <span class="tech-tag">MySQL</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="portfolio__item" data-category="mobile">
+              <div class="portfolio__image">
+                <img src="images/portfolio/portfolio-educational-app.png" alt="Educational App" />
+                <div class="portfolio__overlay">
+                  <h3>Educational Learning App</h3>
+                  <p>Interactive learning platform for students</p>
+                  <a href="#" class="portfolio__link button">View Case Study</a>
+                </div>
+              </div>
+              <div class="portfolio__content">
+                <h3 class="portfolio__project-title">Educational Learning Platform</h3>
+                <p class="portfolio__description">Created an engaging educational mobile app with interactive lessons, progress tracking, and gamification features.</p>
+                <div class="portfolio__tech">
+                  <span class="tech-tag">Flutter</span>
+                  <span class="tech-tag">Dart</span>
+                  <span class="tech-tag">PostgreSQL</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="portfolio__item" data-category="consulting">
+              <div class="portfolio__image">
+                <img src="images/portfolio/portfolio-startup-strategy.png" alt="Startup Tech Strategy" />
+                <div class="portfolio__overlay">
+                  <h3>Startup Tech Strategy</h3>
+                  <p>Technology roadmap and architecture planning</p>
+                  <a href="#" class="portfolio__link button">View Case Study</a>
+                </div>
+              </div>
+              <div class="portfolio__content">
+                <h3 class="portfolio__project-title">Startup Technology Strategy</h3>
+                <p class="portfolio__description">Provided comprehensive technology consulting for a fintech startup, including architecture design and implementation roadmap.</p>
+                <div class="portfolio__tech">
+                  <span class="tech-tag">Architecture Design</span>
+                  <span class="tech-tag">Tech Stack Planning</span>
+                  <span class="tech-tag">Scalability Strategy</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <section class="page__outro outro outro_services">
+        <div class="outro__container">
+          <h2 class="outro__title title">Ready to Start Your Project?</h2>
+          <div class="outro__text">
+            Let's discuss how BlueWave Solutions can help bring your vision to life. Our team is ready to deliver exceptional results for your business.
+          </div>
+          <div class="outro__actions">
+            <a href="contact.html" class="outro__button button">Get a Quote</a>
+            <a href="contact.html" class="outro__button button outro__button--secondary">Book a Call</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer__container">
+        <a href="#" class="footer__policy">Privacy Policy – Terms & Conditions</a>
+        <a href="index.html" class="footer__logo logo" style="display:flex;align-items:center;gap:16px;">
+          <img src="images/logo.png" alt="BlueWave Solutions Logo" style="height:120px;vertical-align:middle;">
+        </a>
+        <div class="footer__copyright">Copyright © 2025 BlueWave Solutions – All Rights Reserved</div>
+      </div>
+    </footer>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
